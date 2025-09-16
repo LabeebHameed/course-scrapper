@@ -1,0 +1,1127 @@
+[
+  {
+    "id": "C-6498-001",
+    "title": "Bachelor of Science [B.Sc] - Chemistry",
+    "description": "A graduation level program in Bachelor of Science [B.Sc]. specializing in Science with focus on Chemistry. Duration: 3 Years. Mode: Full Time. Format: On Campus. Eligibility: 10+2.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "3 Years ",
+    "eligibilityCriteria": "10+2",
+    "fee": 939,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "Chemistry",
+    "type": "UG",
+    "category": "Science",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "939",
+        "application": "1000",
+        "other": "5000",
+        "total": "6939"
+      },
+      {
+        "year": "2",
+        "fee": "939",
+        "application": "0",
+        "other": "5000",
+        "total": "5939"
+      },
+      {
+        "year": "3",
+        "fee": "939",
+        "application": "0",
+        "other": "5000",
+        "total": "5939"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "10+2",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-002",
+    "title": "Bachelor of Science [B.Sc] - Plant Science",
+    "description": "A graduation level program in Bachelor of Science [B.Sc]. specializing in Science with focus on Plant Science. Duration: 3 Years. Mode: Full Time. Format: On Campus. Eligibility: 10+2.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "3 Years ",
+    "eligibilityCriteria": "10+2",
+    "fee": 939,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "Plant Science",
+    "type": "UG",
+    "category": "Science",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "939",
+        "application": "1000",
+        "other": "5000",
+        "total": "6939"
+      },
+      {
+        "year": "2",
+        "fee": "939",
+        "application": "0",
+        "other": "5000",
+        "total": "5939"
+      },
+      {
+        "year": "3",
+        "fee": "939",
+        "application": "0",
+        "other": "5000",
+        "total": "5939"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "10+2",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-003",
+    "title": "Bachelor of Science [B.Sc] - Geography",
+    "description": "A graduation level program in Bachelor of Science [B.Sc]. specializing in Science with focus on Geography. Duration: 3 Years. Mode: Full Time. Format: On Campus. Eligibility: 10+2.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "3 Years ",
+    "eligibilityCriteria": "10+2",
+    "fee": 939,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "Geography",
+    "type": "UG",
+    "category": "Science",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "939",
+        "application": "1000",
+        "other": "5000",
+        "total": "6939"
+      },
+      {
+        "year": "2",
+        "fee": "939",
+        "application": "0",
+        "other": "5000",
+        "total": "5939"
+      },
+      {
+        "year": "3",
+        "fee": "939",
+        "application": "0",
+        "other": "5000",
+        "total": "5939"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "10+2",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-004",
+    "title": "Bachelor of Science [B.Sc] - Zoology",
+    "description": "A graduation level program in Bachelor of Science [B.Sc]. specializing in Science with focus on Zoology. Duration: 3 Years. Mode: Full Time. Format: On Campus. Eligibility: 10+2.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "3 Years ",
+    "eligibilityCriteria": "10+2",
+    "fee": 939,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "Zoology",
+    "type": "UG",
+    "category": "Science",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "939",
+        "application": "1000",
+        "other": "5000",
+        "total": "6939"
+      },
+      {
+        "year": "2",
+        "fee": "939",
+        "application": "0",
+        "other": "5000",
+        "total": "5939"
+      },
+      {
+        "year": "3",
+        "fee": "939",
+        "application": "0",
+        "other": "5000",
+        "total": "5939"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "10+2",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-005",
+    "title": "Bachelor of Science [B.Sc] - Physics",
+    "description": "A graduation level program in Bachelor of Science [B.Sc]. specializing in Science with focus on Physics. Duration: 3 Years. Mode: Full Time. Format: On Campus. Eligibility: 10+2.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "3 Years ",
+    "eligibilityCriteria": "10+2",
+    "fee": 939,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "Physics",
+    "type": "UG",
+    "category": "Science",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "939",
+        "application": "1000",
+        "other": "5000",
+        "total": "6939"
+      },
+      {
+        "year": "2",
+        "fee": "939",
+        "application": "0",
+        "other": "5000",
+        "total": "5939"
+      },
+      {
+        "year": "3",
+        "fee": "939",
+        "application": "0",
+        "other": "5000",
+        "total": "5939"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "10+2",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-006",
+    "title": "Bachelor of Science [B.Sc] - Home Science",
+    "description": "A graduation level program in Bachelor of Science [B.Sc]. specializing in Science with focus on Home Science. Duration: 3 Years. Mode: Full Time. Format: On Campus. Eligibility: 10+2.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "3 Years ",
+    "eligibilityCriteria": "10+2",
+    "fee": 939,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "Home Science",
+    "type": "UG",
+    "category": "Science",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "939",
+        "application": "1000",
+        "other": "5000",
+        "total": "6939"
+      },
+      {
+        "year": "2",
+        "fee": "939",
+        "application": "0",
+        "other": "5000",
+        "total": "5939"
+      },
+      {
+        "year": "3",
+        "fee": "939",
+        "application": "0",
+        "other": "5000",
+        "total": "5939"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "10+2",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-007",
+    "title": "Bachelor of Science [B.Sc] - Mathematics",
+    "description": "A graduation level program in Bachelor of Science [B.Sc]. specializing in Science with focus on Mathematics. Duration: 3 Years. Mode: Full Time. Format: On Campus. Eligibility: 10+2.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "3 Years ",
+    "eligibilityCriteria": "10+2",
+    "fee": 939,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "Mathematics",
+    "type": "UG",
+    "category": "Science",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "939",
+        "application": "1000",
+        "other": "5000",
+        "total": "6939"
+      },
+      {
+        "year": "2",
+        "fee": "939",
+        "application": "0",
+        "other": "5000",
+        "total": "5939"
+      },
+      {
+        "year": "3",
+        "fee": "939",
+        "application": "0",
+        "other": "5000",
+        "total": "5939"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "10+2",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-008",
+    "title": "Bachelor of Arts [BA] - English",
+    "description": "A graduation level program in Bachelor of Arts [BA]. specializing in Arts with focus on English. Duration: 3 Years. Mode: Full Time. Format: On Campus. Eligibility: 10+2. Student Rating: 4.2/5 based on 3 reviews.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "3 Years ",
+    "eligibilityCriteria": "10+2",
+    "fee": 843,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "English",
+    "type": "UG",
+    "category": "Arts",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "843",
+        "application": "1000",
+        "other": "5000",
+        "total": "6843"
+      },
+      {
+        "year": "2",
+        "fee": "843",
+        "application": "0",
+        "other": "5000",
+        "total": "5843"
+      },
+      {
+        "year": "3",
+        "fee": "843",
+        "application": "0",
+        "other": "5000",
+        "total": "5843"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "10+2",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-009",
+    "title": "Bachelor of Arts [BA] - Economics",
+    "description": "A graduation level program in Bachelor of Arts [BA]. specializing in Arts with focus on Economics. Duration: 3 Years. Mode: Full Time. Format: On Campus. Eligibility: 10+2. Student Rating: 4.2/5 based on 3 reviews.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "3 Years ",
+    "eligibilityCriteria": "10+2",
+    "fee": 843,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "Economics",
+    "type": "UG",
+    "category": "Arts",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "843",
+        "application": "1000",
+        "other": "5000",
+        "total": "6843"
+      },
+      {
+        "year": "2",
+        "fee": "843",
+        "application": "0",
+        "other": "5000",
+        "total": "5843"
+      },
+      {
+        "year": "3",
+        "fee": "843",
+        "application": "0",
+        "other": "5000",
+        "total": "5843"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "10+2",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-010",
+    "title": "Bachelor of Arts [BA] - Political Science",
+    "description": "A graduation level program in Bachelor of Arts [BA]. specializing in Arts with focus on Political Science. Duration: 3 Years. Mode: Full Time. Format: On Campus. Eligibility: 10+2. Student Rating: 4.2/5 based on 3 reviews.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "3 Years ",
+    "eligibilityCriteria": "10+2",
+    "fee": 843,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "Political Science",
+    "type": "UG",
+    "category": "Arts",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "843",
+        "application": "1000",
+        "other": "5000",
+        "total": "6843"
+      },
+      {
+        "year": "2",
+        "fee": "843",
+        "application": "0",
+        "other": "5000",
+        "total": "5843"
+      },
+      {
+        "year": "3",
+        "fee": "843",
+        "application": "0",
+        "other": "5000",
+        "total": "5843"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "10+2",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-011",
+    "title": "Bachelor of Arts [BA] - History",
+    "description": "A graduation level program in Bachelor of Arts [BA]. specializing in Arts with focus on History. Duration: 3 Years. Mode: Full Time. Format: On Campus. Eligibility: 10+2. Student Rating: 4.2/5 based on 3 reviews.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "3 Years ",
+    "eligibilityCriteria": "10+2",
+    "fee": 843,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "History",
+    "type": "UG",
+    "category": "Arts",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "843",
+        "application": "1000",
+        "other": "5000",
+        "total": "6843"
+      },
+      {
+        "year": "2",
+        "fee": "843",
+        "application": "0",
+        "other": "5000",
+        "total": "5843"
+      },
+      {
+        "year": "3",
+        "fee": "843",
+        "application": "0",
+        "other": "5000",
+        "total": "5843"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "10+2",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-012",
+    "title": "Bachelor of Arts [BA] - Tamil",
+    "description": "A graduation level program in Bachelor of Arts [BA]. specializing in Arts with focus on Tamil. Duration: 3 Years. Mode: Full Time. Format: On Campus. Eligibility: 10+2. Student Rating: 4.2/5 based on 3 reviews.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "3 Years ",
+    "eligibilityCriteria": "10+2",
+    "fee": 843,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "Tamil",
+    "type": "UG",
+    "category": "Arts",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "843",
+        "application": "1000",
+        "other": "5000",
+        "total": "6843"
+      },
+      {
+        "year": "2",
+        "fee": "843",
+        "application": "0",
+        "other": "5000",
+        "total": "5843"
+      },
+      {
+        "year": "3",
+        "fee": "843",
+        "application": "0",
+        "other": "5000",
+        "total": "5843"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "10+2",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-013",
+    "title": "Bachelor of Arts [BA] - Bengali",
+    "description": "A graduation level program in Bachelor of Arts [BA]. specializing in Arts with focus on Bengali. Duration: 3 Years. Mode: Full Time. Format: On Campus. Eligibility: 10+2. Student Rating: 4.2/5 based on 3 reviews.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "3 Years ",
+    "eligibilityCriteria": "10+2",
+    "fee": 843,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "Bengali",
+    "type": "UG",
+    "category": "Arts",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "843",
+        "application": "1000",
+        "other": "5000",
+        "total": "6843"
+      },
+      {
+        "year": "2",
+        "fee": "843",
+        "application": "0",
+        "other": "5000",
+        "total": "5843"
+      },
+      {
+        "year": "3",
+        "fee": "843",
+        "application": "0",
+        "other": "5000",
+        "total": "5843"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "10+2",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-014",
+    "title": "Bachelor of Arts [BA] - Hindi",
+    "description": "A graduation level program in Bachelor of Arts [BA]. specializing in Arts with focus on Hindi. Duration: 3 Years. Mode: Full Time. Format: On Campus. Eligibility: 10+2. Student Rating: 4.2/5 based on 3 reviews.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "3 Years ",
+    "eligibilityCriteria": "10+2",
+    "fee": 843,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "Hindi",
+    "type": "UG",
+    "category": "Arts",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "843",
+        "application": "1000",
+        "other": "5000",
+        "total": "6843"
+      },
+      {
+        "year": "2",
+        "fee": "843",
+        "application": "0",
+        "other": "5000",
+        "total": "5843"
+      },
+      {
+        "year": "3",
+        "fee": "843",
+        "application": "0",
+        "other": "5000",
+        "total": "5843"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "10+2",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-015",
+    "title": "Master of Science [M.Sc] - Chemistry",
+    "description": "A post graduation level program in Master of Science [M.Sc]. specializing in Science with focus on Chemistry. Duration: 2 Years. Mode: Full Time. Format: On Campus. Eligibility: Graduation.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "2 Years ",
+    "eligibilityCriteria": "Graduation",
+    "fee": 1128,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "Chemistry",
+    "type": "PG",
+    "category": "Science",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "1128",
+        "application": "1000",
+        "other": "5000",
+        "total": "7128"
+      },
+      {
+        "year": "2",
+        "fee": "1128",
+        "application": "0",
+        "other": "5000",
+        "total": "6128"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "Graduation",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-016",
+    "title": "Master of Science [M.Sc] - Plant Science",
+    "description": "A post graduation level program in Master of Science [M.Sc]. specializing in Science with focus on Plant Science. Duration: 2 Years. Mode: Full Time. Format: On Campus. Eligibility: Graduation.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "2 Years ",
+    "eligibilityCriteria": "Graduation",
+    "fee": 1128,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "Plant Science",
+    "type": "PG",
+    "category": "Science",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "1128",
+        "application": "1000",
+        "other": "5000",
+        "total": "7128"
+      },
+      {
+        "year": "2",
+        "fee": "1128",
+        "application": "0",
+        "other": "5000",
+        "total": "6128"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "Graduation",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-017",
+    "title": "Master of Science [M.Sc] - Computer Science",
+    "description": "A post graduation level program in Master of Science [M.Sc]. specializing in Science with focus on Computer Science. Duration: 2 Years. Mode: Full Time. Format: On Campus. Eligibility: Graduation.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "2 Years ",
+    "eligibilityCriteria": "Graduation",
+    "fee": 1128,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "Computer Science",
+    "type": "PG",
+    "category": "Science",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "1128",
+        "application": "1000",
+        "other": "5000",
+        "total": "7128"
+      },
+      {
+        "year": "2",
+        "fee": "1128",
+        "application": "0",
+        "other": "5000",
+        "total": "6128"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "Graduation",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-018",
+    "title": "Master of Science [M.Sc] - Geography",
+    "description": "A post graduation level program in Master of Science [M.Sc]. specializing in Science with focus on Geography. Duration: 2 Years. Mode: Full Time. Format: On Campus. Eligibility: Graduation.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "2 Years ",
+    "eligibilityCriteria": "Graduation",
+    "fee": 1128,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "Geography",
+    "type": "PG",
+    "category": "Science",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "1128",
+        "application": "1000",
+        "other": "5000",
+        "total": "7128"
+      },
+      {
+        "year": "2",
+        "fee": "1128",
+        "application": "0",
+        "other": "5000",
+        "total": "6128"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "Graduation",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-019",
+    "title": "Bachelor of Business Administration [BBA] (Tourism and Travel Management) - Tourism And Travel Management",
+    "description": "A graduation level program in Bachelor of Business Administration [BBA] (Tourism and Travel Management). specializing in Management with focus on Tourism And Travel Management. Duration: 3 Years. Mode: Full Time. Format: On Campus. Eligibility: 10+2.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "3 Years ",
+    "eligibilityCriteria": "10+2",
+    "fee": 843,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "Tourism And Travel Management",
+    "type": "UG",
+    "category": "Commerce",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "843",
+        "application": "1000",
+        "other": "5000",
+        "total": "6843"
+      },
+      {
+        "year": "2",
+        "fee": "843",
+        "application": "0",
+        "other": "5000",
+        "total": "5843"
+      },
+      {
+        "year": "3",
+        "fee": "843",
+        "application": "0",
+        "other": "5000",
+        "total": "5843"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "10+2",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-020",
+    "title": "Master of Arts [MA] - English",
+    "description": "A post graduation level program in Master of Arts [MA]. specializing in Arts with focus on English. Duration: 2 Years. Mode: Full Time. Format: On Campus. Eligibility: Graduation.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "2 Years ",
+    "eligibilityCriteria": "Graduation",
+    "fee": 1008,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "English",
+    "type": "PG",
+    "category": "Arts",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "1008",
+        "application": "1000",
+        "other": "5000",
+        "total": "7008"
+      },
+      {
+        "year": "2",
+        "fee": "1008",
+        "application": "0",
+        "other": "5000",
+        "total": "6008"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "Graduation",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-021",
+    "title": "Master of Arts [MA] - Bengali",
+    "description": "A post graduation level program in Master of Arts [MA]. specializing in Arts with focus on Bengali. Duration: 2 Years. Mode: Full Time. Format: On Campus. Eligibility: Graduation.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "2 Years ",
+    "eligibilityCriteria": "Graduation",
+    "fee": 1008,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "Bengali",
+    "type": "PG",
+    "category": "Arts",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "1008",
+        "application": "1000",
+        "other": "5000",
+        "total": "7008"
+      },
+      {
+        "year": "2",
+        "fee": "1008",
+        "application": "0",
+        "other": "5000",
+        "total": "6008"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "Graduation",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-022",
+    "title": "Master of Arts [MA] - Hindi",
+    "description": "A post graduation level program in Master of Arts [MA]. specializing in Arts with focus on Hindi. Duration: 2 Years. Mode: Full Time. Format: On Campus. Eligibility: Graduation.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "2 Years ",
+    "eligibilityCriteria": "Graduation",
+    "fee": 1008,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "Hindi",
+    "type": "PG",
+    "category": "Arts",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "1008",
+        "application": "1000",
+        "other": "5000",
+        "total": "7008"
+      },
+      {
+        "year": "2",
+        "fee": "1008",
+        "application": "0",
+        "other": "5000",
+        "total": "6008"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "Graduation",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-023",
+    "title": "Master of Arts [MA] - Political Science",
+    "description": "A post graduation level program in Master of Arts [MA]. specializing in Arts with focus on Political Science. Duration: 2 Years. Mode: Full Time. Format: On Campus. Eligibility: Graduation.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "2 Years ",
+    "eligibilityCriteria": "Graduation",
+    "fee": 1008,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "Political Science",
+    "type": "PG",
+    "category": "Arts",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "1008",
+        "application": "1000",
+        "other": "5000",
+        "total": "7008"
+      },
+      {
+        "year": "2",
+        "fee": "1008",
+        "application": "0",
+        "other": "5000",
+        "total": "6008"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "Graduation",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-024",
+    "title": "Bachelor of Computer Applications [BCA]",
+    "description": "A graduation level program in Bachelor of Computer Applications [BCA]. specializing in Computer Applications. Duration: 3 Years. Mode: Full Time. Format: On Campus. Eligibility: 10+2.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "3 Years ",
+    "eligibilityCriteria": "10+2",
+    "fee": 939,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "General",
+    "type": "UG",
+    "category": "Engineering",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "939",
+        "application": "1000",
+        "other": "5000",
+        "total": "6939"
+      },
+      {
+        "year": "2",
+        "fee": "939",
+        "application": "0",
+        "other": "5000",
+        "total": "5939"
+      },
+      {
+        "year": "3",
+        "fee": "939",
+        "application": "0",
+        "other": "5000",
+        "total": "5939"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "10+2",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-025",
+    "title": "Bachelor of Physical Education [B.P.Ed]",
+    "description": "A graduation level program in Bachelor of Physical Education [B.P.Ed]. specializing in Education with focus on Physical Education. Duration: 3 Years. Mode: Full Time. Format: On Campus. Eligibility: 10+2 or Graduation.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "3 Years ",
+    "eligibilityCriteria": "10+2 or Graduation",
+    "fee": 276,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "General",
+    "type": "UG",
+    "category": "",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "276",
+        "application": "1000",
+        "other": "5000",
+        "total": "6276"
+      },
+      {
+        "year": "2",
+        "fee": "276",
+        "application": "0",
+        "other": "5000",
+        "total": "5276"
+      },
+      {
+        "year": "3",
+        "fee": "276",
+        "application": "0",
+        "other": "5000",
+        "total": "5276"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "10+2 or Graduation",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-026",
+    "title": "Master of Commerce [M.Com]",
+    "description": "A post graduation level program in Master of Commerce [M.Com]. specializing in Commerce. Duration: 2 Years. Mode: Full Time. Format: On Campus. Eligibility: Graduation.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "2 Years ",
+    "eligibilityCriteria": "Graduation",
+    "fee": 1008,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "General",
+    "type": "PG",
+    "category": "Commerce",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "1008",
+        "application": "1000",
+        "other": "5000",
+        "total": "7008"
+      },
+      {
+        "year": "2",
+        "fee": "1008",
+        "application": "0",
+        "other": "5000",
+        "total": "6008"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "Graduation",
+    "outcomes": ""
+  },
+  {
+    "id": "C-6498-027",
+    "title": "Bachelor of Commerce [B.Com]",
+    "description": "A graduation level program in Bachelor of Commerce [B.Com]. specializing in Commerce. Duration: 3 Years. Mode: Full Time. Format: On Campus. Eligibility: 10+2. Student Rating: 2.8/5 based on 1 reviews.",
+    "collegeId": "C-6498",
+    "programType": "Full Time",
+    "duration": "3 Years ",
+    "eligibilityCriteria": "10+2",
+    "fee": 843,
+    "syllabusOutline": "",
+    "isActive": true,
+    "applicationStart": "",
+    "applicationEnd": "",
+    "subtitle": "General",
+    "type": "UG",
+    "category": "Commerce",
+    "feeStructure": [
+      {
+        "year": "1",
+        "fee": "843",
+        "application": "1000",
+        "other": "5000",
+        "total": "6843"
+      },
+      {
+        "year": "2",
+        "fee": "843",
+        "application": "0",
+        "other": "5000",
+        "total": "5843"
+      },
+      {
+        "year": "3",
+        "fee": "843",
+        "application": "0",
+        "other": "5000",
+        "total": "5843"
+      }
+    ],
+    "rating": "4.0",
+    "image": "",
+    "prerequisites": "10+2",
+    "outcomes": ""
+  }
+]
